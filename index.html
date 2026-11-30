@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>BetConsciente – Login e Cadastro</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="card">
+  <h1>BetConsciente</h1>
+  <p class="sub">Acompanhe seus hábitos de jogo com consciência.</p>
+
+  <!-- Tela de acesso -->
+  <div id="auth">
+    <div class="tabs">
+      <button id="tabLogin" class="on" type="button">Entrar</button>
+      <button id="tabCad" type="button">Cadastrar</button>
+    </div>
+    <div id="campoNome" class="hidden">
+      <label for="nome">Nome</label>
+      <input id="nome" type="text" autocomplete="name">
+    </div>
+    <label for="email">E-mail</label>
+    <input id="email" type="email" autocomplete="email">
+    <label for="senha">Senha</label>
+    <input id="senha" type="password" autocomplete="current-password">
+    <button id="enviar" class="go" type="button">Entrar</button>
+  </div>
+
+  <!-- Tela após login -->
+  <div id="home" class="hidden">
+    <h2 id="ola"></h2>
+    <p class="sub">Login realizado com sucesso. Aqui ficaria o painel do app.</p>
+    <button id="sair" class="go" type="button">Sair</button>
+  </div>
+
+  <div id="msg"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
